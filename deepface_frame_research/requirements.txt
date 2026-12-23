@@ -1,0 +1,9 @@
+deepface==0.0.93
+tensorflow==2.16.1
+tf-keras==2.16.0
+numpy==1.26.4
+opencv-python==4.10.0.84
+retina-face==0.0.17
+mtcnn==0.1.1
+paho-mqtt==2.1.0
+matplotlib==3.9.2

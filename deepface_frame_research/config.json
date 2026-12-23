@@ -1,0 +1,7 @@
+{
+  "camera": {"index": 0, "width": 640, "height": 480},
+  "model": {"name": "Facenet512", "detector": "retinaface", "cosine_threshold": 0.30, "min_face_size": 60},
+  "enrollment": {"images_per_pose": 20, "interval_s": 0.35, "blur_threshold": 60},
+  "experiment": {"fps": 5, "duration_s": 6, "repetitions": 2, "seed": 2026},
+  "mqtt": {"host": "127.0.0.1", "port": 1883, "group_id": "research-01", "node_id": "indicator-01", "username": "", "password": "", "ack_timeout_s": 3}
+}
